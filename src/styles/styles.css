@@ -1,0 +1,33 @@
+@import url(./global.css);
+
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60.5px;
+    font-family: var(--font-family-inter);
+    align-items: center;
+}
+
+.section-header{
+    display: flex;
+    gap: 30px;
+    font-size: var(--font-size-body);
+    font-weight: var(--font-weight-regular);
+    
+}
+
+.section-header a{
+    text-decoration: none;
+    color: var(--secondary-black);
+}
+
+.btn-login{
+    background-color: var(--primary-green);
+    padding: 12px 30px;
+    border-radius: 10px 0px;
+}
+
+.btn-login a{
+    text-decoration: none;
+    color: var(--secondary-black);
+}
