@@ -21,13 +21,109 @@ header{
     color: var(--secondary-black);
 }
 
-.btn-login{
+.button{
     background-color: var(--primary-green);
     padding: 12px 30px;
-    border-radius: 10px 0px;
+    border-radius: 20px 0px;
 }
 
-.btn-login a{
+.button a{
     text-decoration: none;
     color: var(--secondary-black);
 }
+
+.section-main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    font-family: var(--font-family-inter);
+}
+
+.section-main p{
+    font-size: var(--font-size-body);
+    font-weight: var(--font-weight-regular);
+}
+
+.rating{
+    display: flex;
+    gap: 5px;
+}
+
+.rating span{
+    color: #5F6C72;
+}
+
+.macbook-description{
+    width: 499px;
+}
+
+.product-infos{
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+}
+
+.product-description{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.product-description h4{
+    font-size: var(--font-size-h4);
+    font-weight: var(--font-weight-medium);
+    color: #2DA5F3;
+}
+
+.product-description span{
+    color: #5F6C72;
+    text-decoration: line-through;
+}
+.product-description p{
+    background-color: #EFD33D;
+    padding: 5px 10px;
+    font-weight: var(--font-weight-bold);
+}
+
+.color-selection {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+    gap: 5px;
+}
+
+.color-label {
+  font-size: 14px;
+  color: var(--color-black);
+  margin-bottom: 8px;
+}
+
+.color-options {
+  display: flex;
+  gap: 9px;
+}
+
+.color-dot {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  cursor: pointer;
+  outline: none;
+  background-color: #B2B4B8
+}
+
+.dot2{
+    background-color: #E3E4E5
+}
+
+.button-shop a {
+    background-color: var(--primary-green);
+    padding: 12px 30px;
+    align-self: flex-start;
+    text-decoration: none;
+    color: var(--secondary-black);
+    border-radius: 20px 0px;
+}
+
