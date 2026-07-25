@@ -227,3 +227,145 @@ header{
   }
 }
 
+/* ==========================================================================
+   FOOTER SITE
+   ========================================================================== */
+
+/* ==========================================================================
+   FOOTER SITE
+   ========================================================================== */
+
+.footer-site {
+  width: 100%;
+  background-color: var(--secondary-white);
+  padding: 60px 80px; /* Aumentado o respiro lateral */
+  font-family: var(--font-family-inter);
+  color: var(--secondary-black);
+}
+
+/* Container Principal: Separa o bloco da Esquerda e o da Direita nas pontas */
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between; /* Empurra a logo pra esquerda e o grupo de links pra direita */
+  align-items: flex-start;
+}
+
+/* BLOCO ESQUERDA (Branding) */
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.footer-logo .logo-img {
+  max-width: 140px;
+  height: auto;
+  display: block;
+}
+
+.footer-copyright {
+  font-size: 14px;
+  color: #666666;
+  line-height: 1.4;
+}
+
+/* Ícones de Redes Sociais */
+.footer-socials {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.social-icon {
+  display: inline-block;
+  text-decoration: none;
+  border-radius: 50%;
+  line-height: 0;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.social-icon img {
+  width: 36px;
+  height: 36px;
+  display: block;
+  border-radius: 50%;
+  transition: transform 0.25s ease;
+}
+
+/* Hover suave */
+.social-icon:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(176, 203, 31, 0.4);
+}
+
+.social-icon:hover img {
+  transform: scale(1.05);
+}
+
+/* BLOCO DIREITA (Agrupa as 3 colunas de menu/contato/endereço) */
+.footer-nav-group {
+  display: flex;
+  gap: 60px; /* Espaçamento exato entre Menu, Contato e Endereço */
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Títulos das colunas */
+.footer-title {
+  font-size: 20px; /* Tamanho ajustado conforme o protótipo */
+  font-weight: var(--font-weight-bold);
+  color: #000000;
+  margin-bottom: 16px;
+}
+
+/* Listas de links e informações */
+.footer-links,
+.footer-info {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: var(--secondary-black);
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-regular);
+  transition: color 0.2s ease, transform 0.2s ease;
+  display: inline-block;
+}
+
+.footer-links a:hover {
+  color: var(--primary-green);
+  transform: translateX(3px);
+}
+
+.footer-info li {
+  font-size: var(--font-size-body);
+  color: var(--secondary-black);
+  font-weight: var(--font-weight-regular);
+}
+
+/* Responsividade para telas menores */
+@media (max-width: 900px) {
+  .footer-container {
+    flex-direction: column;
+    gap: 40px;
+  }
+  
+  .footer-nav-group {
+    flex-wrap: wrap;
+    gap: 40px;
+  }
+}
+
+.footer-links a{
+    text-decoration: none;
+    color: var(--secondary-black);
+}
