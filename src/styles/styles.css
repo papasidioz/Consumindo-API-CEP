@@ -1,130 +1,151 @@
 @import url(./global.css);
 
-header{
-    display: flex;
-    justify-content: space-between;
-    padding: 20px 60.5px;
-    font-family: var(--font-family-inter);
-    align-items: center;
+/* ==========================================================================
+   HEADER
+   ========================================================================== */
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60.5px;
+  font-family: var(--font-family-inter);
+  align-items: center;
 }
 
-.section-header{
-    display: flex;
-    gap: 30px;
-    font-size: var(--font-size-body);
-    font-weight: var(--font-weight-regular);
-    
+.section-header {
+  display: flex;
+  gap: 30px;
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-regular);
 }
 
-.section-header a{
-    text-decoration: none;
-    color: var(--secondary-black);
+.section-header a {
+  text-decoration: none;
+  color: var(--secondary-black);
 }
 
-.button{
-    background-color: var(--primary-green);
-    padding: 12px 30px;
-    border-radius: 20px 0px;
+.button {
+  background-color: var(--primary-green);
+  padding: 12px 30px;
+  border-radius: 20px 0px;
 }
 
-.button a{
-    text-decoration: none;
-    color: var(--secondary-black);
+.button a {
+  text-decoration: none;
+  color: var(--secondary-black);
 }
 
-.section-main{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 60px;
-    font-family: var(--font-family-inter);
+/* ==========================================================================
+   SECTION MAIN (PRODUTO)
+   ========================================================================== */
+
+.section-main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  font-family: var(--font-family-inter);
+  padding: 40px 20px;
 }
 
-.section-main p{
-    font-size: var(--font-size-body);
-    font-weight: var(--font-weight-regular);
+.section-main p {
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-regular);
 }
 
-.rating{
-    display: flex;
-    gap: 5px;
+.product-infos {
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
 }
 
-.rating span{
-    color: #5F6C72;
+.rating {
+  display: flex;
+  gap: 5px;
+  align-items: center;
 }
 
-.macbook-description{
-    width: 499px;
+.rating span {
+  color: #5f6c72;
 }
 
-.product-infos{
-    display: flex;
-    gap: 20px;
-    flex-direction: column;
+.macbook-description {
+  width: 499px;
 }
 
-.product-description{
-    display: flex;
-    align-items: center;
-    gap: 12px;
+.product-description {
+  display: flex;
+  align-items: center;
+  gap: 12px;
 }
 
-.product-description h4{
-    font-size: var(--font-size-h4);
-    font-weight: var(--font-weight-medium);
-    color: #2DA5F3;
+.product-description h4 {
+  font-size: var(--font-size-h4);
+  font-weight: var(--font-weight-medium);
+  color: #2da5f3;
 }
 
-.product-description span{
-    color: #5F6C72;
-    text-decoration: line-through;
-}
-.product-description p{
-    background-color: #EFD33D;
-    padding: 5px 10px;
-    font-weight: var(--font-weight-bold);
+.product-description span {
+  color: #5f6c72;
+  text-decoration: line-through;
 }
 
+.product-description p.offer {
+  background-color: #efd33d;
+  padding: 5px 10px;
+  font-weight: var(--font-weight-bold);
+  border-radius: 4px;
+}
+
+/* Seleção de Cores com Hover Laranja Dinâmico */
 .color-selection {
-    display: flex;
-    flex-direction: column;
-    margin-bottom: 15px;
-    gap: 5px;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+  gap: 5px;
 }
 
-.color-label {
+.color-p {
   font-size: 14px;
-  color: var(--color-black);
+  color: var(--secondary-black);
   margin-bottom: 8px;
 }
 
 .color-options {
   display: flex;
-  gap: 9px;
+  gap: 12px;
+  align-items: center;
 }
 
 .color-dot {
-  width: 32px;
-  height: 32px;
+  width: 28px;
+  height: 28px;
   border-radius: 50%;
-  border: 2px solid transparent;
+  border: none;
   cursor: pointer;
-  outline: none;
-  background-color: #B2B4B8
+  outline: 2px solid transparent; /* Anel invisível inicialmente */
+  outline-offset: 3px;             /* Cria o respiro branco interno */
+  background-color: #b2b4b8;
+  transition: outline-color 0.2s ease;
 }
 
-.dot2{
-    background-color: #E3E4E5
+.dot2 {
+  background-color: #e3e4e5;
+}
+
+/* O anel laranja surge EXCLUSIVAMENTE no botão onde o mouse está em cima */
+.color-dot:hover {
+  outline-color: #fa8232;
 }
 
 .button-shop a {
-    background-color: var(--primary-green);
-    padding: 12px 30px;
-    align-self: flex-start;
-    text-decoration: none;
-    color: var(--secondary-black);
-    border-radius: 20px 0px;
+  background-color: var(--primary-green);
+  padding: 12px 30px;
+  align-self: flex-start;
+  text-decoration: none;
+  color: var(--secondary-black);
+  border-radius: 20px 0px;
+  display: inline-block;
 }
 
 /* ==========================================================================
@@ -134,7 +155,7 @@ header{
 .section-forms {
   width: 100%;
   padding: 60px 20px;
-  background-color: #F8F9EE; /* Fundo suave conforme o layout */
+  background-color: #f8f9ee;
   font-family: var(--font-family-inter);
   color: var(--secondary-black);
 }
@@ -152,7 +173,6 @@ header{
   color: #000000;
 }
 
-/* Grid de 3 colunas para replicar o alinhamento da imagem */
 .forms-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -189,9 +209,8 @@ header{
   box-shadow: 0 0 0 2px rgba(176, 203, 31, 0.3);
 }
 
-/* Ajuste da área do botão */
 .button-group {
-  grid-column: 1 / -1; /* Ocupa a largura total da grid */
+  grid-column: 1 / -1;
   margin-top: 10px;
 }
 
@@ -216,21 +235,6 @@ header{
   transform: scale(0.98);
 }
 
-/* Responsividade básica para telas menores */
-@media (max-width: 768px) {
-  .forms-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .forms-title {
-    font-size: var(--font-size-h2);
-  }
-}
-
-/* ==========================================================================
-   FOOTER SITE
-   ========================================================================== */
-
 /* ==========================================================================
    FOOTER SITE
    ========================================================================== */
@@ -238,17 +242,16 @@ header{
 .footer-site {
   width: 100%;
   background-color: var(--secondary-white);
-  padding: 60px 80px; /* Aumentado o respiro lateral */
+  padding: 60px 80px;
   font-family: var(--font-family-inter);
   color: var(--secondary-black);
 }
 
-/* Container Principal: Separa o bloco da Esquerda e o da Direita nas pontas */
 .footer-container {
   max-width: 1200px;
   margin: 0 auto;
   display: flex;
-  justify-content: space-between; /* Empurra a logo pra esquerda e o grupo de links pra direita */
+  justify-content: space-between;
   align-items: flex-start;
 }
 
@@ -294,7 +297,6 @@ header{
   transition: transform 0.25s ease;
 }
 
-/* Hover suave */
 .social-icon:hover {
   transform: translateY(-4px);
   box-shadow: 0 6px 14px rgba(176, 203, 31, 0.4);
@@ -304,10 +306,10 @@ header{
   transform: scale(1.05);
 }
 
-/* BLOCO DIREITA (Agrupa as 3 colunas de menu/contato/endereço) */
+/* BLOCO DIREITA (Agrupa as 3 colunas de navegação) */
 .footer-nav-group {
   display: flex;
-  gap: 60px; /* Espaçamento exato entre Menu, Contato e Endereço */
+  gap: 60px;
 }
 
 .footer-col {
@@ -315,15 +317,13 @@ header{
   flex-direction: column;
 }
 
-/* Títulos das colunas */
 .footer-title {
-  font-size: 20px; /* Tamanho ajustado conforme o protótipo */
+  font-size: 20px;
   font-weight: var(--font-weight-bold);
   color: #000000;
   margin-bottom: 16px;
 }
 
-/* Listas de links e informações */
 .footer-links,
 .footer-info {
   list-style: none;
@@ -352,7 +352,10 @@ header{
   font-weight: var(--font-weight-regular);
 }
 
-/* Responsividade para telas menores */
+/* ==========================================================================
+   RESPONSIVIDADE
+   ========================================================================== */
+
 @media (max-width: 900px) {
   .footer-container {
     flex-direction: column;
@@ -365,7 +368,21 @@ header{
   }
 }
 
-.footer-links a{
-    text-decoration: none;
-    color: var(--secondary-black);
+@media (max-width: 768px) {
+  .section-main {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .macbook-description {
+    width: 100%;
+  }
+
+  .forms-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .forms-title {
+    font-size: var(--font-size-h2);
+  }
 }
